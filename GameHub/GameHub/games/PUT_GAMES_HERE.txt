@@ -1,0 +1,1 @@
+Create one folder per game here. Each game folder should contain its own index.html.
